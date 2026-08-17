@@ -3,7 +3,7 @@
 A web-based telemetry visualization tool built to help Level Designers analyze player behavior, combat hotspots, and loot distribution across LILA BLACK maps.
 
 ### 🔗 Deployed Tool
-**[Click here to view the live dashboard](YOUR_VERCEL_LINK_HERE)**
+**[Click here to view the live dashboard](https://lila-written-test.vercel.app/)**
 
 ---
 
